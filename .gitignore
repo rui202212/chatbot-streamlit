@@ -1,3 +1,17 @@
-env
-.env
+# Environnements virtuels
+.venv/
+venv/
 
+# Fichiers secrets
+.env
+env
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
