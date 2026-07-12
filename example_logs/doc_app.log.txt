@@ -1,0 +1,28 @@
+2026-07-12 17:02:16,880 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:02:16,889 - INFO - Question=je souhaite avoir des ressources de jumeaux numériques | Modele=llama-3.1-8b-instant | Temperature=0.5 | Temps=1.71s
+2026-07-12 17:03:08,639 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:03:08,639 - INFO - Question=je souhaite avoir des ressources de jumeaux numériques | Modele=llama-3.1-8b-instant | Temperature=0.2 | Temps=1.10s
+2026-07-12 17:08:15,665 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:08:15,665 - INFO - Question=je souhaite avoir des ressources de jumeaux numériques | Modele=llama-3.1-8b-instant | Temperature=0.2 | Temps=0.98s
+2026-07-12 17:08:52,852 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:08:52,852 - INFO - Question=je souhaite avoir des ressources de jumeaux numériques | Modele=llama-3.1-8b-instant | Temperature=0.2 | Temps=2.39s
+2026-07-12 17:09:44,167 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:09:44,167 - INFO - Question=quels sont les applications de jumeau numérique dans le BTP | Modele=llama-3.1-8b-instant | Temperature=0.2 | Temps=1.50s
+2026-07-12 17:13:31,361 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:13:31,372 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=llama-3.1-8b-instant | Temperature=0.0 | Temps=1.24s
+2026-07-12 17:15:48,735 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:15:48,735 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=llama-3.1-8b-instant | Temperature=0.0 | Temps=1.66s
+2026-07-12 17:15:50,247 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:15:50,247 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=llama-3.1-8b-instant | Temperature=0.0 | Temps=1.22s
+2026-07-12 17:16:28,129 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:16:28,129 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=openai/gpt-oss-20b | Temperature=0.0 | Temps=2.57s
+2026-07-12 17:20:23,735 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:20:23,735 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=openai/gpt-oss-20b | Temperature=0.0 | Temps=2.68s
+2026-07-12 17:23:16,020 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:23:16,020 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=openai/gpt-oss-20b | Temperature=0.0 | Temps=2.71s
+2026-07-12 17:23:19,020 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:23:19,020 - INFO - Question=citer des ouvrages avec exemples concret d'applications jumeau numérique | Modele=openai/gpt-oss-20b | Temperature=0.0 | Temps=2.61s
+2026-07-12 17:32:21,797 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:32:21,798 - INFO - Question=je souhaite avoir des ressources de jumeaux numériques | Modele=llama-3.1-8b-instant | Temperature=0.5 | Temps=1.09s
+2026-07-12 17:34:29,163 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:34:29,163 - INFO - Question=quels sont les applications de jumeau numérique dans le BTP | Modele=llama-3.1-8b-instant | Temperature=0.5 | Temps=1.24s

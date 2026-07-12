@@ -12,6 +12,3 @@ logs/
 # Python
 __pycache__/
 *.pyc
-
-# Streamlit
-.streamlit/

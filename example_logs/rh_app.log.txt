@@ -1,0 +1,6 @@
+2026-07-12 17:45:48,765 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:45:48,795 - INFO - Question=comment lire la fiche de salaire ? | Modele=llama-3.1-8b-instant | Temperature=0.5 | Temps=1.52s
+2026-07-12 17:46:58,364 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:46:58,364 - INFO - Question=quelle procédure interne pour demander une formation? | Modele=llama-3.1-8b-instant | Temperature=0.5 | Temps=1.33s
+2026-07-12 17:48:02,688 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-12 17:48:02,703 - INFO - Question=vous avez répété le dernier paragraphe. | Modele=llama-3.1-8b-instant | Temperature=0.5 | Temps=0.87s

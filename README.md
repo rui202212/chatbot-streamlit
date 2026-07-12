@@ -1,99 +1,281 @@
-# Prompt Engineering  
-Tout prompt efficace joue sur 4 dimensions:
-- **Rôle/personae**: active un registre de connaissance et un style de réponse. Eviter une personae vague.
-- **Contexte**: élimine l'ambiguïté, réduit les suppositions du modèles.
-- **Contrainte**: délimite l'espace de réponses valides (format, longueur, ton, etc.). Eviter les contraintes contradictoires ou implicites
-- **Format de sortie**: impose une structure parseable (JSON, markdown, liste, etc.). Demander un format et donner un exemple en même temps.
+# **Chatbot Streamlit – Assistant RH et Assistant Documentaliste**  
 
+## Présentation du projet  
 
-# Chatbot et amélioration  
-
-## Persona  
+### Persona  
 Ingénieur IA dans un startup qui développe un chatbot basé sur des modèles de type OpenAI API et Groq.
 
-## Contexte  
+### Contexte  
 Un prototype de chatbot déjà développé (archive\app.py):
 - il répind aux questions des utilisateurs
 - il utilise un LLM via API
 - il fonctionne mais n'est pas prêt pour un usage réel
-Mission: transformer ce prototype en application "robuste" et déployable.
+Mission: transformer ce prototype de chatbot basé sur un Large Language Model (LLM) en une application robuste et déployable.  
+
+Deux assistants spécialisés ont été développés :  
+- Assistant RH  
+- Assistant Documentaliste  
+
+Le projet utilise l'API Groq compatible OpenAI.
+
+## Prompt Engineering  
+
+Tout prompt efficace joue sur 4 dimensions :
+
+### Rôle / Persona  
+Active un registre de connaissance et un style de réponse adapté.  
+Exemples :  
+- Assistant RH d'entreprise  
+- Assistant documentaliste professionnel  
+
+### Contexte  
+Permet de réduire l'ambiguïté et les hypothèses du modèle.  
+Exemple :  
+- Tu aides les employés à répondre à leurs questions RH.  
+
+### Contraintes  
+Délimitent l'espace de réponses possibles.  
+Exemples :  
+- réponse concise  
+- ton professionnel  
+- réponses factuelles  
+
+### Format de sortie  
+Permet d'obtenir des réponses structurées.  
+Exemples :  
+- Markdown  
+- JSON  
+- liste à puces  
+
+## Contexte du TP  
+Prototype de départ : archive/app.py  
+
+Fonctionnalités du prototype :  
+- répond aux questions utilisateurs  
+- utilise un LLM via API  
+- fonctionne mais n'est pas prêt pour un usage réel  
+
+Mission : Transformer ce prototype en application robuste et déployable.  
 
 ## Objectifs pédagogiques  
-Cas d'étude Master 2 du BOC-Learn IT
-- Améliorer la qualité des réponses (température)
-- Gérer les limites d'API (rate limiting)
-- Rendre le système robuste (gestion d'erreurs)
-- Mesurer les performances (monitoring)
-- Déployer une application IA simple
+- améliorer la qualité des réponses (température)  
+- gérer les limites d'API (rate limiting)  
+- rendre le système robuste (gestion des erreurs)  
+- mesurer les performances (monitoring)  
+- déployer une application IA simple  
 
-## créer un repo git
-```bash
+## Création du dépôt Git  
+```sh  
 git init
 git add .
 git commit -m "add app.py only chatbot with streamlit"
 git remote add origin https://github.com/rui202212/chatbot-streamlit.git
 git branch -M main
 git push -u origin main
-
+```  
+Ajout des deux assistants :  
+```sh
 git commit -m "add rh_app and doc_app"
-```
+git push
+```  
 
-## créer un environnement virtuel  
-L’environnement virtuel Python ainsi que les fichiers contenant des clés API sont exclus du dépôt Git à l’aide du fichier .gitignore. Cela permet de garantir la sécurité des secrets, la portabilité du projet et la compatibilité avec le déploiement sur Streamlit Cloud.  
+## Environnement virtuel  
+L’environnement virtuel Python ainsi que les fichiers contenant des clés API sont exclus du dépôt Git à l’aide du fichier .gitignore.  
+Cela garantit :  
+- la sécurité des secrets  
+- la reproductibilité du projet  
+- la compatibilité avec Streamlit Cloud  
 
-```bash
+Installation :  
+```sh 
 python -m venv .venv
-
-.\.venv\Scripts\Activate
-
+.\.venv\Scripts\activate
 python -m pip install --upgrade pip
-python -m pip install streamlit openai python-dotenv
-
-python -m pip freeze > requirements.txt
-# après activation venv
+pip install streamlit openai python-dotenv
+pip freeze > requirements.txt
+# après re-activation venv
 python -m pip install -r requirements.txt
+```  
+Lancement :  
+```sh  
+streamlit run rh_app.py
+```  
+ou  
+```sh  
+streamlit run doc_app.py
+```  
 
-streamlit run app.py
-```
+## Architecture du projet
+```text  
+Chatbot-Streamlit/  
+│  
+├── .streamlit/  
+│   └── config.toml  
+│  
+├── .gitignore  
+├── README.md  
+├── requirements.txt  
+│  
+├── apps/  
+│   ├── rh_app.py  
+│   └── doc_app.py  
+│  
+├── archive/  
+│   └── app.py  
+│  
+├── example_logs/  
+│   ├── doc_app.log.txt  
+│   └── rh_app.log.txt  
+│  
+├── screenshots/  
+│   ├── assistantDocumentalisteIA_bottom&dark-mode.png  
+│   ├── assistantDocumentalisteIA.png  
+│   ├── assistantRH_feedback_statistiques.png  
+│   └── assistantRH_limite-atteinte.png    
+│  
+├── logs/  
+│  
+└── .env  
+```  
 
-## Architecture  
-Chatbot-Streamlit/
-│
-├── .gitignore
-├── README.md
-├── requirements.txt
-├── .env
-│
-├── apps/
-│   ├── logs/
-│   │   ├── rh_app.log
-│   │   └── doc_app.log
-│   ├── rh_app.py
-│   └── doc_app.py
-│
-├── archive/
-│   ├── app.py
-│   └── rh_app_draft.py
-│
-└── .streamlit/
-    └── config.toml
+## Assistant RH  
 
-### un chatbot pour assistant RH et un chatbot pour assistant documentaliste  
+L'assistant RH répond notamment aux questions portant sur :  
+- les congés  
+- les salaires  
+- les avantages sociaux  
+- les formations  
+- les procédures internes  
+- etc.  
 
-## Fonctionnalités  
-- température  
-- rate limiting  
+Fonctionnalités :  
+- température configurable  
+- choix du modèle  
 - monitoring  
+- statistiques  
+- feedback utilisateur  
 - export conversation  
-- reset  
-- logs  
 
-## Limites  
-- Pas de base de données  
-- Pas de RAG  
-- Pas d'authentification  
+## Assistant Documentaliste  
+L'assistant documentaliste aide à :  
+- rechercher des informations  
+- résumer des contenus  
+- expliquer des concepts  
+- identifier des sources pertinentes  
+- structurer une veille documentaire  
 
-## Améliorations futures  
-- RAG  
-- Connexion utilisateurs
-- Stockage conversations  
+Fonctionnalités :  
+- température configurable  
+- choix du modèle  
+- monitoring  
+- catégorisation des questions  
+- export conversation  
+
+## Fonctionnalités implémentées  
+
+### Gestion de la température  
+Trois niveaux ont été testés :  
+#### Température = 0  
+- réponses déterministes  
+- forte cohérence  
+- faible créativité  
+#### Température = 0.5  
+- compromis précision / créativité  
+#### Température = 1  
+- réponses plus variées  
+- créativité plus importante  
+- risque d'imprécisions  
+
+### Rate Limiting  
+Afin de respecter les limitations des API :
+- compteur de requêtes  
+- délai entre requêtes  
+- message d'avertissement en cas de dépassement  
+
+### Gestion des erreurs  
+Les erreurs gérées sont :  
+- clé API manquante  
+- réponse vide  
+- erreur API  
+- timeout  
+- saisie utilisateur invalide  
+
+Des messages clairs sont affichés à l'utilisateur.
+
+### Monitoring et métriques  
+#### Métriques techniques  
+- nombre de requêtes  
+- temps de réponse moyen  
+- nombre d'erreurs  
+#### Métriques métier  
+- nombre de questions  
+- type de question  
+- satisfaction utilisateur  
+
+### Amélioration UX
+Fonctionnalités ajoutées :  
+- formulaire sécurisé avec st.form()  
+- historique de conversation  
+- bouton Reset  
+- export des conversations  
+- statistiques en sidebar  
+- feedback utilisateur  
+- choix dynamique du modèle  
+
+## Exemple de logs  
+Les journaux générés par les applications sont volontairement exclus du dépôt Git
+via `.gitignore`.
+Afin d'illustrer le monitoring mis en place, quelques exemples anonymisés sont
+fournis dans :
+```text
+example_logs/
+```  
+
+Exemple :  
+```log  
+2026-04-20 15:42:10 INFO
+Question=Quels sont mes congés ?
+Modele=llama-3.1-8b-instant
+Temperature=0.5
+Temps=1.32s
+```  
+
+## Captures d'écran  
+Des captures d'écran des apps sont fournis dans :  
+```text
+screenshots/
+```  
+
+## Déploiement  
+Le projet est déployé sur Streamlit Community Cloud.  
+
+Applications :  
+- Assistant RH  
+- Assistant Documentaliste  
+
+Configuration des secrets :  
+```py      
+GROQ_API_KEY = "my_api_key"
+```  
+
+## Limites actuelles  
+Le projet ne gère pas :  
+- l'authentification utilisateur  
+- une base de données  
+- le stockage persistant des conversations  
+- le téléchargement et l'analyse de documents PDF  
+- le RAG (Retrieval Augmented Generation)  
+
+## Pistes d'amélioration  
+- intégration d'un moteur RAG  
+- recherche documentaire sur PDF  
+- connexion utilisateurs  
+- stockage des échanges en base de données  
+- tableau de bord d'administration  
+- statistiques avancées  
+- déploiement Docker  
+- monitoring avec Prometheus / Grafana  
+
+## Auteur
+Projet réalisé dans le cadre du Master 2 Learn IT – TP2 IA Conversationnelle.  
+Auteur : rui202212.  
