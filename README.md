@@ -2,7 +2,7 @@
 
 ## URLs  
 Chatbot Assistant RH : [https://chatbot-rh-app.streamlit.app/](https://chatbot-rh-app.streamlit.app/)  
-Chatbot Assistant Documentaliste : [https://chatbot-documentaliste-app.streamlit.app/](https://chatbot-documentaliste-app.streamlit.app/)
+Chatbot Assistant Documentaliste : [https://chatbot-documentaliste-app.streamlit.app/](https://chatbot-documentaliste-app.streamlit.app/)  
 Repository : [https://github.com/rui202212/chatbot-streamlit.git](https://github.com/rui202212/chatbot-streamlit.git)
 
 ## Présentation du projet  
